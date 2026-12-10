@@ -1,0 +1,9 @@
+name: poc
+on: push
+permissions: { id-token: write, contents: read }
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "actor=$GITHUB_ACTOR owner=$GITHUB_REPOSITORY_OWNER repo=$GITHUB_REPOSITORY"
